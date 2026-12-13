@@ -74,6 +74,11 @@ implementación y gestión del proyecto de la memoria.
 | 25/11/2026 | Sprint 19 | [67 · Bug: borrar una cuenta cancelaba sus planes sin avisar a nadie](67-bug-planes-de-una-cuenta-borrada.md) |
 | 25/11/2026 | Sprint 19 | [68 · HU-052 Recuerdos del plan: la galería y el cierre de la historia](68-hu052-recuerdos-del-plan-cierre.md) |
 | 25/11/2026 | Sprint 19 | [69 · La prueba en un Android real y el cierre de las historias de Stories](69-prueba-en-android-real-y-cierre-de-stories.md) |
+| 12/12/2026 | Sprint 22 | [70 · HU-034 Compartir mi plan con un contacto de confianza](70-hu034-contacto-de-confianza.md) |
+| 12/12/2026 | Sprint 22 | [71 · HU-031 Compatibilidad por nivel y aficiones](71-hu031-compatibilidad.md) |
+| 12/12/2026 | Sprint 22 | [72 · HU-043 Mis estadísticas y HU-061 Avales de nivel](72-hu043-hu061-estadisticas-y-avales.md) |
+| 12/12/2026 | Sprint 22 | [73 · Incidencia: el gateway del stack de E2E dejaba de responder tras unos 124 tests](73-gateway-e2e-sin-respuesta.md) |
+| 12/12/2026 | Sprint 22 | [74 · HU-046 y HU-041 en el backend, las fotos del álbum en el resumen y el WebView antiguo](74-hu046-hu041-backend-y-fotos-del-resumen.md) |
 
 ## Convenciones
 
